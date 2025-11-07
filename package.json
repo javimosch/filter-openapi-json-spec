@@ -1,0 +1,26 @@
+{
+  "name": "filter-openapi-json-spec",
+  "version": "1.0.0",
+  "description": "A CLI tool to filter OpenAPI JSON specifications.",
+  "keywords": [
+    "openapi",
+    "swagger",
+    "cli",
+    "filter",
+    "spec"
+  ],
+  "license": "ISC",
+  "author": "arancibiajav@gmail.com",
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:javimosch/filter-openapi-json-spec.git"
+  },
+  "type": "commonjs",
+  "main": "index.js",
+  "bin": {
+    "filter-openapi-json-spec": "index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
